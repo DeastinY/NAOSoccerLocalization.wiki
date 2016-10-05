@@ -1,4 +1,4 @@
-# Project Plan (Due date October 13 at noon)
+**Due date October 13 at noon**
 
 First Presentation can be pretty rough
 - What do we do
